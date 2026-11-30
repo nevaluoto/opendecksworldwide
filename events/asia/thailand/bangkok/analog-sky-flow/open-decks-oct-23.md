@@ -1,6 +1,6 @@
 ---
-title: "Open Dekcs"
-status: active
+title: "Open Decks"
+status: inactive
 date: 2026-10-23
 time: "20:00–00:00"
 links:

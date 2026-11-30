@@ -1,6 +1,6 @@
 ---
 title: "Open Decks at Speakerbox"
-status: active
+status: inactive
 date: 2026-05-12
 time: "21:00–late"
 genres: [open format]
