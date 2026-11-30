@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 date: 2026-09-19
 time: "18:00–00:00"
 genres: [lounge, ambient, deep house, vocal house, latin house, funky, disco, retro, "old school", experimental, "world music"]
