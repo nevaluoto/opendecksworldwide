@@ -1,6 +1,6 @@
 ---
 title: "Social Sundays Present - Open Decks"
-status: active
+status: inactive
 date: 2026-08-09
 time: "12:00–21:00"
 links:

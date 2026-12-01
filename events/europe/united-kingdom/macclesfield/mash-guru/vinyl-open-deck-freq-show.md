@@ -1,6 +1,6 @@
 ---
 title: "Vinyl Open Deck - FREQ Show"
-status: active
+status: inactive
 date: 2026-08-28
 time: "19:00"
 gear: "Vinyl only"

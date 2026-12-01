@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 date: 2026-09-10
 time: "17:00"
 cost: "30 PLN participation fee, payable at sign-up"

@@ -1,6 +1,6 @@
 ---
 title: "CEL LAB: Open Decks"
-status: active
+status: inactive
 date: 2026-08-22
 time: "21:00–04:00"
 gear: "CD players or turntables — no sync policy"

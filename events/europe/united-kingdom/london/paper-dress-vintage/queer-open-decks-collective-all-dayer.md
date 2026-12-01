@@ -1,6 +1,6 @@
 ---
 title: "Queer Open Decks Collective All Dayer"
-status: active
+status: inactive
 date: 2026-08-22
 time: "13:00 onward"
 links:

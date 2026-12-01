@@ -1,6 +1,6 @@
 ---
 title: "Elements Open Deck Night"
-status: active
+status: inactive
 date: 2026-09-10
 time: "19:00–23:00"
 links:

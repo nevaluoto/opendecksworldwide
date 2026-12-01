@@ -2,6 +2,7 @@
 title: "Open Deck Nights"
 status: active
 recurrence: "Every Tuesday"
+date: 2026-12-01
 time: "19:00–02:30"
 links:
   facebook: https://www.facebook.com/events/2068151113931741

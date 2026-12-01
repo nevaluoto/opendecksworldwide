@@ -1,6 +1,6 @@
 ---
 title: "OPEN DECKS NIGHT"
-status: active
+status: inactive
 date: 2026-08-27
 time: "21:00 onward"
 gear: "Bring your own DJ controller, or use the venue's FLX4"

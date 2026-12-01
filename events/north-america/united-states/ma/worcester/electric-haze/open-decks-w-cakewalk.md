@@ -1,6 +1,6 @@
 ---
 title: "Open Decks w/ Cakewalk"
-status: active
+status: inactive
 date: 2026-10-02
 time: "20:00"
 links:

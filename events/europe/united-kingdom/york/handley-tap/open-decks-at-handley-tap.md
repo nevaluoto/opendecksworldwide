@@ -1,6 +1,6 @@
 ---
 title: "Open Decks at Handley Tap"
-status: active
+status: inactive
 date: 2026-09-25
 time: "17:00"
 links:

@@ -1,6 +1,6 @@
 ---
 title: "ONLYCHLANS CMK OPEN DECKS VOL. 3"
-status: active
+status: inactive
 date: 2026-10-01
 time: "18:00"
 links:

@@ -1,6 +1,6 @@
 ---
 title: "SOUTHSIDE SOCIAL: Open Decks - Vinyl edition"
-status: active
+status: inactive
 date: 2026-08-16
 time: "16:00–20:00"
 links:

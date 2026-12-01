@@ -1,6 +1,6 @@
 ---
 title: "TTE & TnM – OPEN DECKS"
-status: active
+status: inactive
 date: 2026-08-08
 time: "21:00 onward"
 genres: [house, trance, techno]

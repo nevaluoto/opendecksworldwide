@@ -1,6 +1,6 @@
 ---
 title: "Roll The Beats - August Edition"
-status: active
+status: inactive
 date: 2026-08-14
 time: "19:00–22:00"
 cost: "$5 — register from 6:45pm on the night"

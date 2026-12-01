@@ -1,6 +1,6 @@
 ---
 title: "Open Decks Flow Jam"
-status: active
+status: inactive
 date: 2026-08-23
 time: "Open decks 1:00–2:30PM, event runs until 9PM"
 links:

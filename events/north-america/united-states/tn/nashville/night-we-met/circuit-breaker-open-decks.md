@@ -1,6 +1,6 @@
 ---
 title: "Circuit Breaker: Open Decks"
-status: active
+status: inactive
 date: 2026-09-09
 time: "sign-up from 19:30"
 gear: "2x Pioneer CDJ-3000s, Pioneer A9 mixer"

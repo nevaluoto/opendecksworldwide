@@ -2,7 +2,7 @@
 title: "Open Decks"
 status: active
 recurrence: "1st Tuesday of every month"
-date: 2026-09-01
+date: 2026-12-01
 time: "19:00–21:00"
 gear: "Vinyl-only"
 links:

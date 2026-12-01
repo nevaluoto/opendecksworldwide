@@ -1,6 +1,6 @@
 ---
 title: "Open decks"
-status: active
+status: inactive
 date: 2026-08-14
 time: "19:00 onward"
 signup: "First come, first served — 8x 30-minute slots, 22:00–02:00"

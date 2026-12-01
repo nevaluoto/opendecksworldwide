@@ -1,6 +1,6 @@
 ---
 title: "You Play!!! - Open Decks"
-status: active
+status: inactive
 date: 2026-09-10
 time: "18:00"
 gear: "Pioneer XDJ-RR"

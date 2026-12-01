@@ -1,6 +1,6 @@
 ---
 title: "Open Decks at Jaguar Shoes"
-status: active
+status: inactive
 date: 2026-09-27
 time: "13:00"
 genres: [jazz, funk, disco, soul, latin, folk, afrobeat, "broken beat", house, hip hop, reggae]

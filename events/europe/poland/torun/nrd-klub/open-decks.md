@@ -2,12 +2,17 @@
 title: "Open Decks"
 status: active
 recurrence: "Every Thursday"
-date: 2026-08-06
-time: "20:00"
-signup: "https://docs.google.com/forms/d/e/1FAIpQLSdG9lSuXlHQoYC9UJG5c3CzNCAPVf6DObdqwLyiBhwmewET3A/viewform"
+date: 2026-12-03
+time: "20:00–23:45"
+signup: "https://docs.google.com/forms/d/e/1FAIpQLSehSuR1JXuhbd_8Ctn9-yrzqRidADd9PjyveF1M_GC9y4zBFg/viewform"
+cost: "Free entry"
 links:
-  facebook: https://www.facebook.com/events/1071225841919462
+  facebook: https://www.facebook.com/events/944672595067151/
+  instagram: https://www.instagram.com/el_diablo_the_dj
 added: 2026-08-06
 ---
 
-Weekly Thursday open decks night at NRD Klub in Toruń.
+Weekly Thursday open decks at NRD Klub in Toruń for DJs who want to try
+themselves out on the club's gear. Fill in the application form and they'll
+message you back; questions go to the host, El Diablo, on Instagram. The last
+Thursday of every month is a vinyl-only edition.

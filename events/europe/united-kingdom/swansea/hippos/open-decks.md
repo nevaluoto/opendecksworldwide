@@ -2,7 +2,7 @@
 title: "Open Decks"
 status: active
 recurrence: "Every Wednesday"
-date: 2026-08-12
+date: 2026-12-02
 time: "19:00–23:30"
 links:
   facebook: https://www.facebook.com/events/2144104622818841

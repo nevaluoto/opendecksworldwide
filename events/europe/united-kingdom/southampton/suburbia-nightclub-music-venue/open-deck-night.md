@@ -1,6 +1,6 @@
 ---
 title: "Open Deck Night"
-status: active
+status: inactive
 date: 2026-08-30
 time: "17:00–22:00"
 links:

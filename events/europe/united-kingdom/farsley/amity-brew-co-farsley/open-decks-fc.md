@@ -2,7 +2,7 @@
 title: "Open Decks FC"
 status: active
 recurrence: "Monthly — confirmed dates: Fri Oct 23, Fri Nov 13, Fri Nov 27, Fri Dec 11, Thu Dec 24, 2026"
-date: 2026-10-23
+date: 2026-12-11
 time: "17:00–22:00"
 gear: "Vinyl only"
 links:

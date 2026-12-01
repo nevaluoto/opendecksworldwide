@@ -1,6 +1,6 @@
 ---
 title: "Open Deck Sessions - DJ Night"
-status: active
+status: inactive
 date: 2026-08-14
 time: "21:00"
 links:

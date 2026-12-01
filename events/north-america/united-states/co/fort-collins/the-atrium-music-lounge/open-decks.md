@@ -2,7 +2,6 @@
 title: "Open Decks"
 status: active
 recurrence: "First Sunday of every month"
-date: 2026-09-06
 time: "13:00–18:00"
 gear: "XDJ Rekordbox controller"
 age: "21+"

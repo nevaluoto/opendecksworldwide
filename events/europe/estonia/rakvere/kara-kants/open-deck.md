@@ -1,6 +1,6 @@
 ---
 title: "Open Deck"
-status: active
+status: inactive
 date: 2026-08-21
 time: "19:00–01:00"
 signup: "Two slots — application via Facebook DM"

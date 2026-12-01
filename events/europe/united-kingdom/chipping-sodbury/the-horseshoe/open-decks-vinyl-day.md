@@ -1,6 +1,6 @@
 ---
 title: "Open Decks Vinyl Day"
-status: active
+status: inactive
 date: 2026-09-19
 time: "11:00"
 links:

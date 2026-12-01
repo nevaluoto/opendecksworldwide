@@ -2,6 +2,7 @@
 title: "Divynyl open deck Mondays"
 status: active
 recurrence: "Every Monday"
+date: 2026-12-07
 time: "18:00 onward"
 gear: "Pre-90s vinyl only"
 links:

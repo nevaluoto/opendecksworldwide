@@ -1,6 +1,6 @@
 ---
 title: "FINAL OPEN DECKS"
-status: active
+status: inactive
 date: 2026-09-05
 time: "20:00–late"
 genres: ["drum & bass", house, dubstep, "140's", ukg, techno, trance, "hip hop", other]

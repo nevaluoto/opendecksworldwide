@@ -1,6 +1,6 @@
 ---
 title: "Ouvert Open Decks"
-status: active
+status: inactive
 date: 2026-10-09
 time: "20:00–23:00"
 links:

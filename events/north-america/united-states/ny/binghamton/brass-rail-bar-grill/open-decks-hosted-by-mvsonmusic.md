@@ -1,6 +1,6 @@
 ---
 title: "Open Decks Hosted by MvsonMusic"
-status: active
+status: inactive
 date: 2026-09-04
 time: "21:00"
 links:

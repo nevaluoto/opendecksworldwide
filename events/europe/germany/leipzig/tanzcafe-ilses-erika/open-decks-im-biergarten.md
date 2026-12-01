@@ -1,6 +1,6 @@
 ---
 title: "OPEN DECKS im Biergarten"
-status: active
+status: inactive
 date: 2026-08-05
 time: "18:00 onward"
 gear: "Bring your own gear — any genre, max 125 BPM"

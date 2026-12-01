@@ -1,6 +1,6 @@
 ---
 title: "Open Decks at Ouseburn Garden. Vol 2"
-status: active
+status: inactive
 date: 2026-10-08
 time: "18:00"
 links:

@@ -1,6 +1,6 @@
 ---
 title: "Wobble Raves Open Deck Night"
-status: active
+status: inactive
 date: 2026-09-25
 time: "19:00–01:00"
 links:

@@ -1,6 +1,6 @@
 ---
 title: "SPIN: ALL-VINYL OPEN DECKS NITE"
-status: active
+status: inactive
 date: 2026-10-19
 time: "19:00"
 gear: "Vinyl-only"
