@@ -1,6 +1,6 @@
 ---
 title: "Tansha: Open Decks"
-status: active
+status: inactive
 date: 2026-10-17
 time: "19:00–23:00"
 gear: "Pioneer XDJ-XZ, Technics 1210"

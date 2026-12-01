@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 date: 2026-09-19
 time: "21:00"
 gear: "XDJ-XZ"

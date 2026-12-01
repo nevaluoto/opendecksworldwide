@@ -1,6 +1,6 @@
 ---
 title: "OPEN DECKS VOL. 2"
-status: active
+status: inactive
 date: 2026-09-25
 time: "22:00"
 links:

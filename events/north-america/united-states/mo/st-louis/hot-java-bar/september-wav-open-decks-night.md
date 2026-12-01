@@ -1,6 +1,6 @@
 ---
 title: "SEPTEMBER.WAV - Open Decks Night"
-status: active
+status: inactive
 date: 2026-09-18
 time: "21:00"
 links:

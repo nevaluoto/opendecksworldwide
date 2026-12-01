@@ -1,6 +1,6 @@
 ---
 title: "Open Decks Sessions"
-status: active
+status: inactive
 date: 2026-09-25
 time: "19:00"
 links:

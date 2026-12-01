@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 date: 2026-08-26
 time: "19:45"
 gear: "2x CDJ-3000s and DJM-A9"

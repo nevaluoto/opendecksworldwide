@@ -1,6 +1,6 @@
 ---
 title: "Open Decks 4 Year Anniversary Celebration"
-status: active
+status: inactive
 date: 2026-08-29
 links:
   facebook: https://www.facebook.com/events/1511578187319023

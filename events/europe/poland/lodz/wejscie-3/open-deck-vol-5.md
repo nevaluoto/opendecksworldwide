@@ -1,6 +1,6 @@
 ---
 title: "Open Deck Vol. 5"
-status: active
+status: inactive
 date: 2026-08-26
 time: "18:00–01:00"
 links:

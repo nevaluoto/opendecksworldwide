@@ -1,6 +1,6 @@
 ---
 title: "Dance Vinyl Record Fair + Open Decks"
-status: active
+status: inactive
 date: 2026-09-13
 time: "11:00–16:00"
 links:

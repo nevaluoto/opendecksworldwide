@@ -1,6 +1,6 @@
 ---
 title: "Pien Shop Open Decks"
-status: active
+status: inactive
 date: 2026-08-28
 time: "15:00–01:00"
 links:

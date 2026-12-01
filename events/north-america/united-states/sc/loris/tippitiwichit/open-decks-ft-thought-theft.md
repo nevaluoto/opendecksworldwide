@@ -1,6 +1,6 @@
 ---
 title: "Open Decks ft Thought Theft"
-status: active
+status: inactive
 date: 2026-08-21
 time: "20:00–00:00"
 links:

@@ -1,6 +1,6 @@
 ---
 title: "Open Deck By LOV"
-status: active
+status: inactive
 date: 2026-08-28
 time: "18:30–20:00"
 links:

@@ -1,6 +1,6 @@
 ---
 title: "Open Decks DJ Night"
-status: active
+status: inactive
 date: 2026-10-02
 time: "18:00–22:00"
 genres: [house, "bass house", dance]

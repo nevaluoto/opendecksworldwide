@@ -2,7 +2,6 @@
 title: "Club Intro - The Open Decks Early Bird Party"
 status: active
 recurrence: "Every other Thursday"
-date: 2026-08-06
 time: "18:00–00:00"
 links:
   instagram: https://www.instagram.com/club.intro

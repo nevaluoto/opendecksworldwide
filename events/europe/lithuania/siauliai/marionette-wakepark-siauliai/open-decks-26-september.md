@@ -1,6 +1,6 @@
 ---
 title: "Marionette - Open Decks '26"
-status: active
+status: inactive
 date: 2026-09-19
 time: "17:00 onward"
 links:

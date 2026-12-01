@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 date: 2026-10-29
 time: "18:00"
 signup: "https://form.jotform.com/262313077715051"

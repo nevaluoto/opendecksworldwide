@@ -2,7 +2,6 @@
 title: "OPEN DECKS #6 // DOKTOR'S BIRTHDAY EDITION"
 status: active
 recurrence: "Monthly (date varies — check Facebook for the next one)"
-date: 2026-09-19
 time: "20:00–01:00"
 genres: [edm]
 gear: "4x CDJ-3000 and an A9 mixer — no laptops, USB only, Rekordbox-compatible music only, BYO headphones"

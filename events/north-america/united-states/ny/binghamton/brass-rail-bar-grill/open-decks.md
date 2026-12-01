@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 date: 2026-08-22
 links:
   facebook: https://www.facebook.com/events/1815557006557641

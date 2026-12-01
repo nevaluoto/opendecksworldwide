@@ -1,6 +1,6 @@
 ---
 title: "House Of Rhythm: Open Decks 1"
-status: active
+status: inactive
 date: 2026-10-10
 time: "21:00–02:00"
 signup: "Sign up via Facebook or email allure.entertainmenthb@gmail.com"

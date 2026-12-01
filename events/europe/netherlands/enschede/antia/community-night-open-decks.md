@@ -1,6 +1,6 @@
 ---
 title: "Community Night Open Decks"
-status: active
+status: inactive
 date: 2026-08-27
 time: "18:00–00:00"
 links:

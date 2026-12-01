@@ -1,6 +1,6 @@
 ---
 title: "Open decks - Patriot rola"
-status: active
+status: inactive
 date: 2026-08-07
 time: "20:00 onward"
 links:

@@ -2,7 +2,6 @@
 title: "Open Decks"
 status: active
 recurrence: "Tuesdays Aug 4, 11, and 18, 2026"
-date: 2026-08-11
 time: "20:00–00:00"
 gear: "2x CDJ-2000s, 1x Nexus 900 mixer"
 links:

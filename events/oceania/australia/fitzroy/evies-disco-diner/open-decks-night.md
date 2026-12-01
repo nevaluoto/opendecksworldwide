@@ -1,6 +1,6 @@
 ---
 title: "Open Decks Night"
-status: active
+status: inactive
 date: 2026-08-14
 time: "18:00–01:00"
 gear: "Bring your own USB and headphones"

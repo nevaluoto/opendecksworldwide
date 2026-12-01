@@ -1,6 +1,6 @@
 ---
 title: "Open Decks w/ Ceviché & Life After Trance"
-status: active
+status: inactive
 date: 2026-10-06
 time: "19:00–02:00"
 links:

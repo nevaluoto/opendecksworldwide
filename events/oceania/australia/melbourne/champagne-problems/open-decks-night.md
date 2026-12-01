@@ -1,6 +1,6 @@
 ---
 title: "Open Decks Night"
-status: active
+status: inactive
 date: 2026-09-18
 time: "18:00–01:00"
 signup: "First round registration 5:45PM, second round registration 8:45PM"

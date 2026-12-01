@@ -1,6 +1,6 @@
 ---
 title: "OPEN DECKS: Boulder's Free All-Ages DJ Night"
-status: active
+status: inactive
 date: 2026-09-02
 time: "doors 18:30"
 gear: "3x Pioneer CDJ-3000s and a DJM-A9 mixer"

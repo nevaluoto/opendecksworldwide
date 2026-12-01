@@ -2,7 +2,6 @@
 title: "Open Decks"
 status: active
 recurrence: "Every second Sunday"
-date: 2026-08-09
 time: "21:00–00:00"
 gear: "2x CDJ-3000s and DJM-A9 mixer"
 links:

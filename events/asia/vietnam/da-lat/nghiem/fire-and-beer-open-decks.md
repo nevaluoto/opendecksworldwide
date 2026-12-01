@@ -1,6 +1,6 @@
 ---
 title: "FIRE & BEER — OPEN DECKS"
-status: active
+status: inactive
 date: 2026-10-09
 time: "from 18:00"
 links:

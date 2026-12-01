@@ -1,6 +1,6 @@
 ---
 title: "Open Deck Wednesday"
-status: active
+status: inactive
 date: 2026-09-16
 time: "19:00–22:00"
 links:

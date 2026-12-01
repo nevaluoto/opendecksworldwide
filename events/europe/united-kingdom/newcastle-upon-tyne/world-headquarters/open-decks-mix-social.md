@@ -1,6 +1,6 @@
 ---
 title: "Open Decks + Mix Social"
-status: active
+status: inactive
 date: 2026-09-15
 time: "19:00–22:00"
 links:

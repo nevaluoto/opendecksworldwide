@@ -1,6 +1,6 @@
 ---
 title: "DJ Simulator: A Vinyl Open Decks Session"
-status: active
+status: inactive
 date: 2026-09-30
 time: "19:30–23:30"
 gear: "Vinyl-only"

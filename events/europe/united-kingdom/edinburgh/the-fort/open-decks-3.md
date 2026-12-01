@@ -1,6 +1,6 @@
 ---
 title: "Open Decks #3 @ The Fort"
-status: active
+status: inactive
 date: 2026-08-08
 time: "18:00 onward"
 links:

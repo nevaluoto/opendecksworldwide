@@ -1,6 +1,6 @@
 ---
 title: "Wickid Thursdayz Open Decks"
-status: active
+status: inactive
 date: 2026-10-01
 time: "18:00"
 cost: "Free before 9pm, then $10 on the door"

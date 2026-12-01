@@ -1,6 +1,6 @@
 ---
 title: "Adam's Open Decks"
-status: active
+status: inactive
 date: 2026-08-30
 time: "14:00–17:00"
 links:

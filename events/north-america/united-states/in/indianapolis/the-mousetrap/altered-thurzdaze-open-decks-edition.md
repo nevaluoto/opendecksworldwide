@@ -1,6 +1,6 @@
 ---
 title: "Altered Thurzdaze: Open Decks Edition"
-status: active
+status: inactive
 date: 2026-09-17
 time: "21:00"
 gear: "2x CDJ-2000NXS2, 1x Pioneer DJM-900NXS2"
