@@ -64,6 +64,12 @@ Only **active** events are shown — the markdown files stay in the repo either 
 - `status: inactive` hides an event (and its page) immediately.
 - One-off events (no `recurrence` field) auto-hide once their `date` passes.
 - Recurring events stay visible until someone flips `status` to `inactive`.
+- For recurring events the "next" date is worked out from `recurrence` when it
+  follows a regular pattern ("Every Thursday", "Every other Wednesday",
+  "First Friday of every month", "2nd and 4th Friday of the month"). That
+  happens at build time and again in the visitor's browser
+  (`src/js/next-date.js`), so it stays right between deploys. Free-form
+  recurrences show their `date` only while it's upcoming.
 - Venue pages stay up even with no active events (the info is evergreen), but
   they're only linked from listings while they have at least one active event.
 
