@@ -1,4 +1,5 @@
 const { DateTime } = require("luxon");
+const { nextOccurrence } = require("./src/js/next-date.js");
 const topojson = require("topojson-client");
 const worldTopology = require("world-atlas/countries-110m.json");
 const { slugify, isActive, pathParts, venueDir } = require("./lib/events");
@@ -247,7 +248,9 @@ function buildSearchIndex(api) {
         continent: vd.continent || null,
         genres: event.data.genres || [],
         recurrence: event.data.recurrence || null,
-        dateLabel: event.data.date
+        dateLabel: event.data.recurrence
+          ? nextDateLabel(event.data.recurrence, event.data.date)
+          : event.data.date
           ? DateTime.fromJSDate(event.data.date, { zone: "utc" }).toFormat("ccc d LLL yyyy")
           : null,
         time: event.data.time || null,
@@ -304,6 +307,17 @@ function collectMapDots(continents) {
   return dots;
 }
 
+// Next occurrence of a recurring event (ISO date or null), as of today (UTC).
+function nextDateIso(recurrence, date) {
+  const anchor = date ? DateTime.fromJSDate(date, { zone: "utc" }).toISODate() : null;
+  return nextOccurrence(recurrence, anchor, DateTime.utc().toISODate());
+}
+
+function nextDateLabel(recurrence, date) {
+  const iso = nextDateIso(recurrence, date);
+  return iso ? DateTime.fromISO(iso, { zone: "utc" }).toFormat("ccc d LLL yyyy") : null;
+}
+
 module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("TEMPLATE-EVENT.md");
@@ -317,6 +331,16 @@ module.exports = function (eleventyConfig) {
     if (!date) return "";
     return DateTime.fromJSDate(date, { zone: "utc" }).toFormat("ccc d LLL yyyy");
   });
+
+  // Recurring events: the next occurrence as of the build (src/js/next-date.js
+  // re-computes it in the browser, since the site is only rebuilt on merges).
+  eleventyConfig.addFilter("nextDate", (recurrence, date) => nextDateIso(recurrence, date));
+  eleventyConfig.addFilter("nextDateFormat", (iso) =>
+    iso ? DateTime.fromISO(iso, { zone: "utc" }).toFormat("ccc d LLL yyyy") : ""
+  );
+  eleventyConfig.addFilter("isoDate", (date) =>
+    date ? DateTime.fromJSDate(date, { zone: "utc" }).toISODate() : ""
+  );
 
   eleventyConfig.addFilter("isUrl", (value) => /^https?:\/\//.test(String(value)));
 

@@ -21,7 +21,8 @@ layout: base.njk
 
   <dl class="event-details">
     {% if recurrence %}
-      <div><dt>When</dt><dd>{{ recurrence }}{% if date %} · next: {{ date | eventDate }}{% endif %}{% if time %} · {{ time }}{% endif %}</dd></div>
+      {% set nextIso = recurrence | nextDate(date) %}
+      <div><dt>When</dt><dd>{{ recurrence }}<span class="next-date" data-next-recurrence="{{ recurrence }}" data-next-anchor="{{ date | isoDate }}"{% if not nextIso %} hidden{% endif %}> · next: <span class="next-date-value">{{ nextIso | nextDateFormat }}</span></span>{% if time %} · {{ time }}{% endif %}</dd></div>
     {% elif date %}
       <div><dt>When</dt><dd>{{ date | eventDate }}{% if time %} · {{ time }}{% endif %}</dd></div>
     {% elif time %}
