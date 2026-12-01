@@ -1,7 +1,7 @@
 ---
 title: "Open Decks & DJ Workshop hosted by Intec (Third Eye Hifi)"
 status: active
-recurrence: "Second Thursday of every month"
+recurrence: "Roughly every 2–4 weeks, usually Wednesdays — dates on Facebook"
 date: 2026-12-02
 time: "18:00 onward"
 links:
