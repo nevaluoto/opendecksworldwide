@@ -1,6 +1,6 @@
 ---
 title: "Open Decks w/ Steen & Life After Trance"
-status: active
+status: inactive
 date: 2026-07-28
 time: "19:00–02:00"
 genres: [trance, techno]

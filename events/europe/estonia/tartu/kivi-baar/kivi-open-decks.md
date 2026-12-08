@@ -1,11 +1,16 @@
 ---
-title: "Kivi Open Decks"
+title: "Open Decks"
 status: active
-recurrence: "Sep 3, Sep 24, Oct 8, and Oct 22, 2026"
-time: "22:00–04:00"
+recurrence: "Thursdays, roughly fortnightly — dates on Facebook"
+date: 2026-12-17
+time: "Doors 20:00, DJs from 22:00"
+signup: "Message Kivi Baar on Facebook to sign up"
+age: "18+"
 links:
-  facebook: https://www.facebook.com/events/2266881027406236
+  facebook: https://www.facebook.com/events/907520752388505/
 added: 2026-08-12
 ---
 
-Kivi Open Decks at Kivi Baar in Tartu, running on four scheduled dates through September and October.
+Kivi Baar's numbered open decks series (#51 on 17 Dec). Bring a USB stick and
+play: no genre restrictions, and set length depends on how many people sign
+up. Participants get bar credit.
