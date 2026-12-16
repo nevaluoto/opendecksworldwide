@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 recurrence: "Sep 18, 19, and 20, 2026"
 date: 2026-09-20
 links:

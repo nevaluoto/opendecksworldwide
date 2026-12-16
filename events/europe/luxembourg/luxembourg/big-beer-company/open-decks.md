@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 recurrence: "Every Saturday during August"
 date: 2026-08-08
 time: "17:00–22:00"

@@ -1,6 +1,6 @@
 ---
 title: "Open Deck Bank Holiday Session"
-status: active
+status: inactive
 recurrence: "Sat Aug 29 and Sun Aug 30, 2026, starting 12PM both days"
 date: 2026-08-29
 time: "12:00"
