@@ -2,7 +2,7 @@
 title: "Open Decks - DJ Open Mic"
 status: active
 recurrence: "Monthly on the second Wednesday — Dec 9, Feb 10, Mar 10 and Apr 14 (no January date)"
-date: 2026-12-09
+date: 2027-02-10
 time: "18:30–22:00"
 gear: "Pioneer XDJ-RR — bring a Rekordbox-formatted USB"
 signup: "At the door, first come, first served — arrive early"
