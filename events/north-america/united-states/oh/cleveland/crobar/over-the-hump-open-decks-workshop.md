@@ -1,8 +1,8 @@
 ---
 title: "Over The Hump Open Decks & DJ Workshop"
 status: active
-recurrence: "Monthly"
-date: 2026-08-13
+recurrence: "Second Thursday of every month"
+date: 2027-01-14
 time: "19:00–00:00"
 cost: "No cover"
 signup: "First come, first served"
@@ -21,5 +21,4 @@ club equipment.
 Bring your laptop, USBs, or gear for hands-on assistance with Rekordbox,
 Serato, music organization, workflow tips, and general DJ support. Each
 month also features a guest speaker from the Cleveland DJ community sharing
-their journey, insights, and advice for developing artists — the August 13
-session features Navy Jayde.
+their journey, insights, and advice for developing artists.
