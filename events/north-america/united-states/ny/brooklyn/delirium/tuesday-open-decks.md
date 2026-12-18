@@ -1,16 +1,17 @@
 ---
 title: "Tuesday Open Decks"
 status: active
-date: 2026-12-15
+date: 2027-01-05
 time: "20:00–01:00"
-signup: "First come, first served — 20-minute sets"
-cost: "$10 entry"
+signup: "First come, first served — 20-minute sets, arrive early to get a slot"
+cost: "$10 entry (everyone, including guests)"
 links:
-  event-page: https://www.instagram.com/p/Df8EWHPAWMM/
-  host: https://www.instagram.com/jojo_blackkk/
+  event-page: https://www.instagram.com/p/DhBJcQDAjZd/
+  host: https://www.instagram.com/dj.doublediamond/
 added: 2026-12-03
 ---
 
-Tuesday open decks at Delirium DJ Studio, hosted by Science. Spin a 20-minute
-set in front of an intimate studio audience, or just come to dance. Open to all
-genders, all genres and all experience levels. BYOB.
+Monthly Tuesday open decks at Delirium DJ Studio; the host changes each month
+(January: DJ Double Diamond). Just bring your USB and headphones and spin a
+20-minute set in front of an intimate studio audience, or come to dance. Open to
+all genders, all genres and all experience levels. BYOB.
