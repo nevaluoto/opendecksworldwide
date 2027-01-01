@@ -2,9 +2,11 @@
 title: "Nhậu – Alibi Open Deck Nights"
 status: active
 recurrence: "Every Tuesday"
-time: "19:00 onward"
+date: 2027-01-05
+time: "19:00–23:00"
+signup: "Open to all DJs"
 links:
-  facebook: https://www.facebook.com/events/1019205757374088
+  facebook: https://www.facebook.com/events/1161075440153557/
 added: 2026-07-31
 ---
 

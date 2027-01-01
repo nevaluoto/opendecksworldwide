@@ -1,11 +1,13 @@
 ---
 title: "Elements Open Deck Night"
-status: inactive
-date: 2026-09-10
-time: "19:00–23:00"
+status: active
+date: 2027-01-14
+time: "From 19:00"
 links:
-  facebook: https://www.facebook.com/events/1772965510509468
+  event-page: https://www.elementslive.uk/events/elements-dj-open-deck-night-3/
+  facebook: https://www.facebook.com/events/1651234072816360/
 added: 2026-08-08
 ---
 
-Elements open deck night at Elements Live Lounge in Ripley.
+Open deck night for the local DJ community at Elements Live Lounge in Ripley:
+all styles, all levels, everyone welcome.

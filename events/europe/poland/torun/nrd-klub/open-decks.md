@@ -2,12 +2,12 @@
 title: "Open Decks"
 status: active
 recurrence: "Every Thursday"
-date: 2026-12-03
+date: 2027-01-07
 time: "20:00–23:45"
 signup: "https://docs.google.com/forms/d/e/1FAIpQLSehSuR1JXuhbd_8Ctn9-yrzqRidADd9PjyveF1M_GC9y4zBFg/viewform"
 cost: "Free entry"
 links:
-  facebook: https://www.facebook.com/events/944672595067151/
+  facebook: https://www.facebook.com/events/30259382880417725/
   instagram: https://www.instagram.com/el_diablo_the_dj
 added: 2026-08-06
 ---

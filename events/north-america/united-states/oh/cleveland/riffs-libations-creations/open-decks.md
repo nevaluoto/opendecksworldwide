@@ -1,6 +1,6 @@
 ---
 title: "Open Decks"
-status: active
+status: inactive
 recurrence: "Every Thursday"
 date: 2026-08-06
 signup: "Signups via Instagram on Thursday mornings"
